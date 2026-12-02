@@ -1,4 +1,3 @@
-<img style="width:100%" src="img/intro.png">
 <h2> Top projects✅ </h2>
 <ul>
 <li>No one. Gonna fresh start after a life lost. </li>
